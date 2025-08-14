@@ -1,0 +1,154 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+  background-color: rgb(0, 0, 0);
+  font-family: 'Times New Roman', Times, serif; 
+}
+
+nav {
+  background-color: white;
+  padding: 8px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 58px;
+  margin-bottom: 69px;
+}
+nav p {
+  font-weight: 50;
+ 
+}
+#destinations {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+
+}
+#actions {
+ display: flex;
+  gap: 16px;
+  align-items: center;
+  padding-top: 0px;
+
+}
+
+
+section {
+  height: 460px;
+  background-color: black;
+  color: white;
+  padding: 24px 72px;
+    margin-bottom: -110px;
+
+}
+
+h1,
+h2 {
+  text-align: center;
+}
+
+h1 {
+  margin-top: 0;
+  font-size: 32px;
+}
+
+h2 {
+  font-size: 16px;
+  margin-bottom: 0;
+}
+
+input {
+  height: 50px;
+  width: 80%;
+  max-width: 600px;
+  border-radius: 29px;
+  border: 0px;
+  padding: 0 24px;
+  font-size: 16px;
+}
+.input-wrapper {
+  display: flex;
+  justify-content: center;
+  margin: 24px 0;
+}
+
+main {
+    display: flex;
+  flex-wrap: wrap;
+  justify-content: center; /* optional: centers cards horizontally */
+  align-items: center;     /* ✅ vertically centers cards */
+  gap: 32px;               /* ✅ spacing between cards */
+  background-color: white;
+  padding: 32px 72px;
+}
+
+nav button {
+  background-color: #ea4c89;
+  border-radius: 8px;
+  padding: 10px 16px;
+  border: 0;
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.img-placeholder {
+  width: 355px;
+  height: 270px;
+  background-color: gray;
+  border-radius: 10px;
+
+}
+
+.card-footer {
+  font-size: 14px;
+  display: flex;
+  justify-content: space-between;
+
+}
+
+.card-footer * {
+  margin-top: 8px;
+}
+
+#subnav {
+  padding: 32px 72px 0;
+  background-color: white;
+  display: flex;
+  justify-content: space-between;
+
+}
+
+#subnav button {
+  border-radius: 8px;
+  padding: 10px 16px;
+  border: 1px solid black;
+  background-color: white;
+  margin-left: 130px;
+  margin-right: 130px;
+}
+
+#trending p {
+  background-color: white;
+  color: black;
+  border-radius: 50px;
+  padding: 6px 15px;
+
+}
+
+#trending {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  padding: 16px 0;
+  justify-content: center;
+}
+
+#hero {
+  align-items: center;
+border-radius: 40em;
+}
+
+
